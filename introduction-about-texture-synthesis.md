@@ -16,3 +16,5 @@ main method: input sample and compute enormous feature response matrix Gl on the
 
 **improve:** add Edge extraction 
 
+**process** github ：http://github.com/leongatys/Deep Textures
+
